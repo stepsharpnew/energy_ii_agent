@@ -1,0 +1,18 @@
+[project]
+name = "energo-ii-agent"
+version = "0.1.0"
+description = "MVP pipeline for modular estimate automation from SOBX, PDF, and Excel bundles."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["openai>=1.0.0"]
+pdf = ["pypdf>=4.0.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+estimate = "estimate.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
